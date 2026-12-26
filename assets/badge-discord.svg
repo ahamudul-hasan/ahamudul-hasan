@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 179 28" width="179" height="28" role="img" aria-label="Discord moonlightx031">
+  <defs>
+    <clipPath id="bclip"><rect width="179" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#bclip)">
+    <rect width="77" height="28" fill="#111a2c"/>
+    <rect x="77" width="102" height="28" fill="#232c38"/>
+    <line x1="77" y1="0" x2="77" y2="28" stroke="#313e50" stroke-width="1"/>
+    <path d="M10.5 10.6C12 9.7 13.7 9.4 15.5 9.4C17.3 9.4 19 9.7 20.5 10.6C21.3 12.2 21.8 14.1 21.8 16.1C20.5 17.1 19 17.7 17.6 17.9L16.8 16.5M10.5 10.6C9.7 12.2 9.2 14.1 9.2 16.1C10.5 17.1 12 17.7 13.4 17.9L14.2 16.5" fill="none" stroke="#c79be0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 16.7C14.4 17.3 16.6 17.3 18.5 16.7" fill="none" stroke="#c79be0" stroke-width="1.15" stroke-linecap="round"/><circle cx="13.2" cy="14" r="1.1" fill="#c79be0"/><circle cx="17.8" cy="14" r="1.1" fill="#c79be0"/>
+    <text x="27" y="18" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.2" font-weight="600" fill="#8b949e">Discord</text>
+    <text x="128.0" y="18" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.2" font-weight="600" fill="#f3ead8" text-anchor="middle">moonlightx031</text>
+  </g>
+  <rect x="0.5" y="0.5" width="178" height="27" rx="6" fill="none" stroke="#313e50" stroke-width="1"/>
+</svg>
