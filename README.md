@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <sub>Computer Science & Engineering (4th Year)  •  Building end-to-end web platforms, intelligent LLM workflows, and CUDA-accelerated software.</sub>
+  <sub>  •  Building end-to-end web platforms and intelligent LLM workflows.</sub>
 </p>
 
 <p align="center">
